@@ -37,7 +37,7 @@ A fully serverless reminder app on AWS. A user opens a static website, enters a 
 - Created an **IAM execution role** with permission to send email through SES and write logs to CloudWatch.
 - Tested it manually with a test event to confirm the email arrives.
 - **Execution Role**
-  {
+  '''{
 	"Version": "2012-10-17",
 	"Statement": [
 		{
@@ -50,7 +50,8 @@ A fully serverless reminder app on AWS. A user opens a static website, enters a 
 			"Effect": "Allow"
 		}
 	]
-}
+  }
+  '''
 
 ### Stage 3: Step Functions state machine (the timer and flow)
 - Created a state machine with two states:
