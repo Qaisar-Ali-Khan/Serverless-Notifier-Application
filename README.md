@@ -203,3 +203,9 @@ class DecimalEncoder(json.JSONEncoder):
 
 ---
 
+## Acknowledgements
+
+This project was developed as part of my learning journey while following Adrian Cantril SAA course. His detailed explanations and practical demonstrations helped me understand AWS services and serverless architecture.
+
+All credit for the original course material and teaching content goes to Adrian Cantrill.
+
