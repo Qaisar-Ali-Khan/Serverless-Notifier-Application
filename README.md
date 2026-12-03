@@ -2,6 +2,9 @@
 
 A fully serverless reminder app on AWS. A user opens a static website, enters a **wait time**, a **message** and an **email address**, and clicks a button. After the wait time passes, an email with the message is sent automatically. No servers to manage.
 
+<img width="1600" height="900" alt="WhatsApp Image 2026-12-03 at 6 29 55 PM" src="https://github.com/user-attachments/assets/21f5b0e2-067d-487d-a267-a2de5804f53e" />
+
+
 ---
 
 ## Architecture
