@@ -51,7 +51,6 @@ A fully serverless reminder app on AWS. A user opens a static website, enters a 
 		}
 	]
   }
-  ```
 
   
 - **Lambda Function Code**
@@ -72,7 +71,7 @@ def lambda_handler(event, context):
         }
     )
     return 'Success!'
-  ```
+```
 
 ### Stage 3: Step Functions state machine (the timer and flow)
 - Created a state machine with two states:
