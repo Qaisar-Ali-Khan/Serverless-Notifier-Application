@@ -195,6 +195,8 @@ class DecimalEncoder(json.JSONEncoder):
 - Each service needs its own IAM role with only the permissions it needs (least privilege).
 - Step Functions makes waiting and sequencing simple compared to coding timers.
 - CloudWatch Logs is the first place to look when a Lambda fails.
+  <img width="1331" height="707" alt="Screenshot (267)" src="https://github.com/user-attachments/assets/ff3630ce-47ca-4606-a947-b2cab875fb4c" />
+
 
 ---
 
