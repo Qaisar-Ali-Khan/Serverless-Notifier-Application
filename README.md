@@ -103,7 +103,7 @@ def lambda_handler(event, context):
 	]
 }
 
--**Lambda Function Code**
+- **Lambda Function Code**
 ```import boto3, json, os, decimal
 
 SM_ARN = 'YOUR_STATEMACHINE_ARN'
@@ -151,10 +151,11 @@ class DecimalEncoder(json.JSONEncoder):
 - Uploaded `index.html`, the CSS, the images and the JavaScript file.
 - Put the API Gateway invoke URL (including stage and resource path) into the JavaScript file.
 - Result: clicking the button on the website triggers the whole chain and an email arrives after the wait time.
-- <img width="1920" height="896" alt="Screenshot (271)" src="https://github.com/user-attachments/assets/249ad5ed-56c5-4bba-b228-c3691a9a98dc" />
+  <img width="1920" height="612" alt="Screenshot (272)" src="https://github.com/user-attachments/assets/2c56edd2-1ee3-4456-af4e-2fb25211b881" />
+
 
   
-**Bucket Policy** to make it public accessable.
+- **Bucket Policy** to make it public accessable.
   ```{
     "Version":"2012-10-17",
     "Statement":[
