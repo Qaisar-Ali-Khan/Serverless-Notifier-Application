@@ -87,7 +87,7 @@ def lambda_handler(event, context):
 - Created a **REST API** in API Gateway with a **POST** method connected to the API Lambda.
 - **Enabled CORS** on the resource that holds the POST method (including OPTIONS, Default 4XX and Default 5XX).
 - **Deployed the API** to a stage (`prod`) and copied the invoke URL.
-- <img width="1920" height="964" alt="Screenshot (269)" src="https://github.com/user-attachments/assets/7b0cdccb-903b-4b4e-9285-9a2083a18b7f" />
+  <img width="1920" height="964" alt="Screenshot (269)" src="https://github.com/user-attachments/assets/7b0cdccb-903b-4b4e-9285-9a2083a18b7f" />
 - **Lambda Execution Role**
   ```{
 	"Version": "2012-10-17",
