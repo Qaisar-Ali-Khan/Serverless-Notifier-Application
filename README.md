@@ -102,7 +102,7 @@ def lambda_handler(event, context):
 			"Effect": "Allow"
 		}
 	]
-} ```
+  }```
 
 
 - **Lambda Function Code**
