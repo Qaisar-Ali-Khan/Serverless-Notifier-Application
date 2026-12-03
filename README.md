@@ -50,7 +50,7 @@ A fully serverless reminder app on AWS. A user opens a static website, enters a 
 			"Effect": "Allow"
 		}
 	]
-  }```
+  }
 
 - **Lambda Function Code**
 ```import boto3, os, json
@@ -78,7 +78,7 @@ def lambda_handler(event, context):
   2. **Task**: invokes the Email Lambda after the wait is over.
 - Created a role that lets Step Functions invoke the Email Lambda.
 - Why Step Functions: it can wait for long periods without paying for a running server or a Lambda that sits idle.
-- <img width="1920" height="673" alt="Screenshot (266)" src="https://github.com/user-attachments/assets/8f1ead8a-d860-4ce0-9b8d-c2e9f48bf5a3" />
+ <img width="1920" height="673" alt="Screenshot (266)" src="https://github.com/user-attachments/assets/8f1ead8a-d860-4ce0-9b8d-c2e9f48bf5a3" />
 
 
 ### Stage 4: API Gateway + API Lambda (the front door)
@@ -101,7 +101,7 @@ def lambda_handler(event, context):
 			"Effect": "Allow"
 		}
 	]
-}```
+}
 
 -**Lambda Function Code**
 ```import boto3, json, os, decimal
@@ -151,7 +151,9 @@ class DecimalEncoder(json.JSONEncoder):
 - Uploaded `index.html`, the CSS, the images and the JavaScript file.
 - Put the API Gateway invoke URL (including stage and resource path) into the JavaScript file.
 - Result: clicking the button on the website triggers the whole chain and an email arrives after the wait time.
-<img width="1920" height="1080" alt="Screenshot (270)" src="https://github.com/user-attachments/assets/934bba30-f285-4f2a-957a-8dcecc447b26" />
+- <img width="1920" height="896" alt="Screenshot (271)" src="https://github.com/user-attachments/assets/249ad5ed-56c5-4bba-b228-c3691a9a98dc" />
+
+  
 **Bucket Policy** to make it public accessable.
   ```{
     "Version":"2012-10-17",
