@@ -51,7 +51,9 @@ A fully serverless reminder app on AWS. A user opens a static website, enters a 
 		}
 	]
   }
+  ```
 
+  
 - **Lambda Function Code**
 ```import boto3, os, json
 
@@ -102,6 +104,7 @@ def lambda_handler(event, context):
 		}
 	]
 }
+
 
 - **Lambda Function Code**
 ```import boto3, json, os, decimal
@@ -168,7 +171,7 @@ class DecimalEncoder(json.JSONEncoder):
       }
     ]
   }
-```
+
 
 ---
 
