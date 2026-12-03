@@ -31,13 +31,26 @@ A fully serverless reminder app on AWS. A user opens a static website, enters a 
 - Verified the sender email identity in SES.
 - SES starts in **sandbox mode**, so the receiver address must be verified too.
 - Result: SES can send emails from my verified address.
-<img width="1920" height="1080" alt="Screenshot (264)" src="https://github.com/user-attachments/assets/b3827963-6509-42f5-8c5e-27516da036dd" />
-
 
 ### Stage 2: Email Lambda (the worker)
 - Created a Lambda function (Python) that takes `email` and `message` from its input and sends the email using the SES API (`boto3`).
 - Created an **IAM execution role** with permission to send email through SES and write logs to CloudWatch.
 - Tested it manually with a test event to confirm the email arrives.
+- **Execution Role**
+  {
+	"Version": "2012-10-17",
+	"Statement": [
+		{
+			"Action": [
+				"ses:*",
+				"sns:*",
+				"states:*"
+			],
+			"Resource": "*",
+			"Effect": "Allow"
+		}
+	]
+}
 
 ### Stage 3: Step Functions state machine (the timer and flow)
 - Created a state machine with two states:
